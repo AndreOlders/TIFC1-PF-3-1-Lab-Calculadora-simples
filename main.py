@@ -18,31 +18,31 @@ while continuar == "s":
 
         # recebe dois numeros
 
-    num1 = float((input("Digite o primeiro numero: ")))
-    num2 = float((input("Digite o segundo numero: ")))
+    num1 = float(input("Digite o primeiro numero: "))
+    num2 = float(input("Digite o segundo numero: "))
 
 # realizando operacao de soma
     if opcao == 1:
-        resultado: int = num1 + num2
-        print("Resultado: " + resultado))
+        resultado = num1+num2
+        print("Resultado: " , resultado)
         continuar = input("Deseja fazer outra operação? (s/n): ")
 
 # realizando operacao de subtracao
     if opcao == 2:
-        resultado: int = num1 - num2
+        resultado = num1-num2
         print("Resultado: " , resultado)
         continuar = input("Deseja fazer outra operação? (s/n): ")
 
 # realizando operacao de multiplicacao
     if opcao == 3:
-        resultado: int = num1 * num2
+        resultado = num1*num2
         print("Resultado: " , resultado)
         continuar = input("Deseja fazer outra operação? (s/n): ")
 
 # realizando operacao de divisao
     if opcao == 4:
         if num2 != 0:
-            resultado: int = num1 // num2
+            resultado = num1//num2
             print("Resultado: " , resultado)
             continuar = input("Deseja fazer outra operação? (s/n): ")
         else:
