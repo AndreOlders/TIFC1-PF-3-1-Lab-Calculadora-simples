@@ -2,7 +2,6 @@
 
 # variavel da resposta de repeticao
 continuar = "s"
-resultado = 0
 
 # Inicio do programa
 while continuar == "s":
