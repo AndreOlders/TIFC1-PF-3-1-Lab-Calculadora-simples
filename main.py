@@ -2,6 +2,7 @@
 
 # variavel da resposta de repeticao
 continuar = "s"
+resultado = 0
 
 # Inicio do programa
 while continuar == "s":
@@ -24,34 +25,30 @@ while continuar == "s":
 # realizando operacao de soma
     if opcao == 1:
         resultado = num1+num2
-        print("Resultado: " , resultado)
-        continuar = input("Deseja fazer outra operação? (s/n): ")
-
+       
 # realizando operacao de subtracao
     if opcao == 2:
         resultado = num1-num2
-        print("Resultado: " , resultado)
-        continuar = input("Deseja fazer outra operação? (s/n): ")
-
+        
 # realizando operacao de multiplicacao
     if opcao == 3:
         resultado = num1*num2
-        print("Resultado: " , resultado)
-        continuar = input("Deseja fazer outra operação? (s/n): ")
-
+        
 # realizando operacao de divisao
-    if opcao == 4:
-        if num2 != 0:
-            resultado = num1//num2
-            print("Resultado: " , resultado)
-            continuar = input("Deseja fazer outra operação? (s/n): ")
-        else:
-            print("Não é possível dividir por zero.")
-            continuar = input("Deseja fazer outra operação? (s/n): ")
+    if num2 == 0:
+        print("Não é possível dividir por zero.")
+    elif opcao == 4:
+        resultado = num1//num2           
 
+# se nao for uma das opcoes retorna erro
     if opcao not in (1,2,3,4):
             print("Operação inválida.")
-            continuar = input("Deseja fazer outra operação? (s/n): ")
+
+# se for uma das opcoes exibe o resultado
+    if opcao in (1,2,3,4):
+        print(f"Resultado: {resultado}")
+
+    continuar = input("Deseja fazer outra operação? (s/n): ")
 
 # repete = n
 print("Calculadora encerrada.")
